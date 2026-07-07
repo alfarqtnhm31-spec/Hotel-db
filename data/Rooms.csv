@@ -1,0 +1,5 @@
+RoomNumber,RoomTypeID,Floor,Status,Notes
+101,1,1,Available,
+102,1,1,Available,
+201,2,2,Available,
+301,3,3,Maintenance,تحت الصيانة
